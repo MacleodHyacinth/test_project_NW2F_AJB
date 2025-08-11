@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Activity 04</title>
+        <style>
+            body {
+                background-color: #233d4d;
+                text-align: center;
+                font-family: "Century Gothic", "Courier New", monospace;
+
+                background-image: url("spacetexture.png");
+                background-repeat: no-repeat;
+                background-blend-mode: darken;
+
+                background-image: url("spacetexture.png");
+                background-repeat: no-repeat;
+                background-blend-mode: darken;
+            }
+            h1{
+                font-weight: bold;
+                padding-left: 20px;
+                padding-right: 20px;
+                padding-top: 20px;
+                padding-bottom: 20px;
+                letter-spacing: 6px;
+                font-size: 100px;
+                text-align: center;
+            }           
+            .top-text{
+                background-image: url("texturespace.png");
+                background-size: 120%;
+                background-clip: text;
+                background-position: right;
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-blend-mode: color-dodge;
+                animation: bg-animation 10s cubic-bezier(.97,.01,.24,.98) infinite;
+            }
+            @keyframes bg-animation {
+                0% {background-position: 0% 0%;}
+                50% {background-position: 100% 100%;}
+                100% {background-position: 0% 0%;}
+            }
+            h2{
+                font-weight: bold;
+                font-size: 100px;
+                text-align: center;
+                margin-top: -170px;
+            }
+            .bottom-border{
+                background-image: url("texturespace.png");
+                background-size: 120%;
+                background-clip: text;
+                background-position: right;
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-blend-mode: color-dodge;
+                animation: bg-animation 10s cubic-bezier(.97,.01,.24,.98) infinite;
+            }
+            @keyframes bg-animation {
+                0% {background-position: 0% 0%;}
+                50% {background-position: 100% 100%;}
+                100% {background-position: 0% 0%;}
+            }
+            .morsecode{
+                background-image: url("texturespace.png");
+                background-size: 120%;
+                background-clip: text;
+                background-position: right;
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-blend-mode: color-dodge;
+                animation: bg-animation 10s cubic-bezier(.97,.01,.24,.98) infinite;
+            }
+            @keyframes bg-animation {
+                0% {background-position: 0% 0%;}
+                50% {background-position: 100% 100%;}
+                100% {background-position: 0% 0%;}
+            }
+            h3 {
+                color: #fe7f2d;
+                font-weight: bold;
+                font-size: 30px;
+                padding: 20px 20px;
+                
+                border: 5px #f59454 solid;
+                border-radius: 100px;
+                border-width: thin;
+                width: 55%;
+                margin: auto;
+                margin-top: -70px;
+                margin-bottom: 500px;
+            }
+            h4{
+                color: #233d4d;
+                font-size: 40px;
+                text-align: left;
+                margin-left: 100px;
+                
+            }
+            .designh4One{
+                background-color: #fe7f2d;
+                width: 13.5%;
+                padding: 20px 20px 20px 20px;
+                border-radius: 100px;
+                margin: auto;
+            }
+            .designh4Two{
+                background-color: #fe7f2d;
+                width: 17.5%;
+                padding: 20px 20px 20px 20px;
+                border-radius: 100px;
+                margin: auto;
+            }
+            .designh4Three{
+                background-color: #fe7f2d;
+                width: 6%;
+                padding: 20px 20px 20px 20px;
+                border-radius: 80px;
+                margin: auto;
+            }
+            .designh4Four{
+                background-color: #fe7f2d;
+                width: 29.5%;
+                padding: 20px 20px 20px 20px;
+                border-radius: 80px;
+                margin: auto;
+            }
+            h5 {
+                color: #fe7f2d;
+                text-align: left;
+                margin-left: 350px;
+                font-size: 25px;
+                text-decoration: underline;
+            }
+            h6{
+                color: #fe7f2d;
+                text-align: left;
+                margin-left: 75px;
+                font-size: 40px;
+                margin-bottom: 10px;
+
+            }
+            p {
+                color: #f49c62;
+                width: 500px;
+                height: 600px;
+                overflow: auto;
+                text-align: justify;
+                font-size: large;
+                line-height: 1.5;
+                margin-left: 200px;
+                padding-right: 20px;
+            }
+            ul{
+                color: #f49c62;
+                width: 500px;
+                height: 200px;
+                overflow: auto;
+                text-align: justify;
+                font-size: large;
+                line-height: 1.5;
+                margin-left: 150px;
+            }
+            ol{
+                color: #f49c62;
+                width: 500px;
+                height: 200px;
+                overflow: auto;
+                text-align: justify;
+                font-size: large;
+                line-height: 1.5;
+                margin-left: 150px;
+            }
+            .paragraph-sp{
+                font-weight: bold;
+                color: #fe7f2d;
+            }
+            .sectioningsize{
+                margin-top: -600px;
+            }
+            .sectioningsize2{
+                margin-bottom: 50px;
+            }
+            .agency{
+                margin-top: -100px;
+                border-radius: 100px;
+                border: #fe7f2d 5px;
+            }
+            table, th, td{
+                border: 1px solid #fe7f2d;
+                color:#f49c62;
+                margin: auto;
+            }
+            th, td{
+                padding: 10px;
+                text-align: center;
+            }
+            #unique-button {
+            background-color: #fe7f2d;
+            color: #233d4d;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            float: left;
+            margin-left: 75px;
+            }
+            #unique-button:hover {
+            background-color: #aa5217;
+            }
+            #unique-button a{
+                text-align: center;
+                float: left;
+                padding: 10px;
+                color: #233d4d;
+                text-decoration: none;
+                width: 85%; 
+                font-size: 25px;
+                margin: auto;
+            }
+            @keyframes appear {
+                from {
+                    opacity: 0;
+                    transform: translateX(-100px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateX(0px);
+                }
+            }
+            .animatedThing{
+                animation: appear linear;
+                animation-timeline: view();
+                animation-range: entry 0% cover 40%;
+            }
+            html{
+                scroll-behavior: smooth;
+            }
+            footer {
+                background-color: #fe7f2d;
+                width: 50%;
+                padding: 10px 10px;
+                border-radius: 100px;
+                margin: auto;
+                right: 0;
+                left: 0;
+                bottom: 0;
+                
+            }
+            .placeholder{
+                right: 700px;
+                position: absolute;
+                top: 150px;
+                z-index: -1;
+            }
+            .placeholder img{
+                width: 500px;
+                height: 600px;
+                position: absolute;
+                z-index: -1;
+            }
+            .textforZ{
+                top: 660px;
+                right: 175px;
+                position: absolute;
+                color: whitesmoke;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 class="top-text">SPACE EXPLORATION</h1>
+        <h2 class="bottom-border">_________________</h2>
+        <h3>HUMANITY'S STEPS TO REACH THE COSMIC HEAVENS</h3>
+        <p id= "#quote" style="font-style: italic; font-weight: bold; text-align: center; margin: auto; margin-top: -400px; color: #fe7f2d;">Reveles stellas ante evanescet</p>
+        <div class="sectioningsize">
+        <h1 class="morsecode">.- -. --. . .-.. ---</h1>
+        </div>
+        
+        <div class="animatedThing">
+            <div class="placeholder">
+                <img src="VoyagerOne.jpg">
+            </div>
+            <p class= "textforZ">Figure 1. Voyager 1 travelling to the outskirts
+            <br>
+            of the Solar System
+            </p>
+        </div>
+
+        <div class="animatedThing">
+            <div>
+                <h4 class="designh4One">Voyager 1</h4>
+                <br><br>
+                <p>Voyager 1 is a space probe launched by NASA on September 5, 1977, as part of the Voyager program to study the outer Solar System and the interstellar space beyond the Sun's heliosphere. It was launched 16 days after its twin, Voyager 2. It communicates through the NASA Deep Space Network (DSN) to receive routine commands and to transmit data to Earth. Real-time distance and velocity data are provided by NASA and JPL. At a distance of 167.34 AU (25.0 billion km; 15.6 billion mi) from Earth as of February 2025, it is the most distant human-made object from Earth.                
+                <br>
+                <br>
+                The probe made flybys of Jupiter, Saturn, and Saturn's largest moon, Titan. NASA had a choice of either doing a Pluto or Titan flyby; exploration of the moon took priority because it was known to have a substantial atmosphere. Voyager 1 studied the weather, magnetic fields, and rings of the two gas giants and was the first probe to provide detailed images of their moons.
+                <br>
+                <br>
+                As part of the Voyager program and like its sister craft Voyager 2, the spacecraft's extended mission is to locate and study the regions and boundaries of the outer heliosphere and to begin exploring the interstellar medium. Voyager 1 crossed the heliopause and entered interstellar space on August 25, 2012, making it the first spacecraft to do so. Two years later, Voyager 1 began experiencing a third wave of coronal mass ejections from the Sun that continued to at least December 15, 2014, further confirming that the probe is in interstellar space.
+                </p>
+                <br>
+                <h5>Awesome Trivias</h5>
+                <ul>
+                    <li>Voyager 1 discovered a thin ring around Jupiter and two new Jovian moons: Thebe and Metis.
+                    </li>
+                    <li>At Saturn, Voyager 1 found five new moons and a new ring called the G-ring.</li>
+                    <li>Voyager 1 is the first human-made object to venture into interstellar space.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="animatedThing">
+            <div class="placeholder">
+                <img src="NewHorizons.png">
+            </div>
+            <p class="textforZ">Figure 2. The New Horizons Spacecraft
+                <br>
+                with Pluto and its Moons.
+            </p>
+        </div>
+
+        <div class="animatedThing">
+            <h4 class="designh4Two">New Horizons</h4>
+            <br><br>
+            <p>Voyager 1 is a space probe launched by NASA on September 5, 1977, as part of the Voyager program to study the outer Solar System and the interstellar space beyond the Sun's heliosphere. It was launched 16 days after its twin, Voyager 2. It communicates through the NASA Deep Space Network (DSN) to receive routine commands and to transmit data to Earth. Real-time distance and velocity data are provided by NASA and JPL. At a distance of 167.34 AU (25.0 billion km; 15.6 billion mi) from Earth as of February 2025, it is the most distant human-made object from Earth.                
+            <br>
+            <br>
+            The probe made flybys of Jupiter, Saturn, and Saturn's largest moon, Titan. NASA had a choice of either doing a Pluto or Titan flyby; exploration of the moon took priority because it was known to have a substantial atmosphere. Voyager 1 studied the weather, magnetic fields, and rings of the two gas giants and was the first probe to provide detailed images of their moons.
+            <br>
+            <br>
+            As part of the Voyager program and like its sister craft Voyager 2, the spacecraft's extended mission is to locate and study the regions and boundaries of the outer heliosphere and to begin exploring the interstellar medium. Voyager 1 crossed the heliopause and entered interstellar space on August 25, 2012, making it the first spacecraft to do so. Two years later, Voyager 1 began experiencing a third wave of coronal mass ejections from the Sun that continued to at least December 15, 2014, further confirming that the probe is in interstellar space.
+            </p>
+            <br>
+            <h5>Key Timelines</h5>
+            <ol>
+                <li>Jan. 19, 2006: Launch
+                </li>
+                <li>July 14, 2015: Pluto Flyby</li>
+                <li>Jan. 1, 2019: Arrokoth Flyby</li>
+                <li>Oct 1, 2024: New Horizons passed 60 times as far from the Sun as Earth is, meaning the spacecraft is twice as far out as Pluto was when New Horizons flew by on July 14, 2015.</li>
+            </ol>
+        </div>
+
+        <div class="animatedThing">
+            <div class="placeholder">
+                <img src="Juno.jpg">
+            </div>
+            <p class="textforZ">Figure 3: Juno approaching Jupiter</p>
+        </div>
+        
+        <div class="animatedThing">
+            <h4 class="designh4Three">Juno</h4>
+            <br><br>
+            <p>Juno is a NASA space probe orbiting the planet Jupiter. It was built by Lockheed Martin and is operated by NASA's Jet Propulsion Laboratory. The spacecraft was launched from Cape Canaveral Air Force Station on August 5, 2011 UTC, as part of the New Frontiers program. Juno entered a polar orbit of Jupiter on July 5, 2016, to begin a scientific investigation of the planet. After completing its mission, Juno was originally planned to be intentionally deorbited into Jupiter's atmosphere, but has since been approved to continue orbiting until contact is lost with the spacecraft.
+            <br>
+            <br>
+            Juno's mission is to measure Jupiter's composition, gravitational field, magnetic field, and polar magnetosphere. It also searches for clues about how the planet formed, including whether it has a rocky core, the amount of water present within the deep atmosphere, mass distribution, and its deep winds, which can reach speeds up to 620 km/h (390 mph).
+            <br>
+            <br>
+            Juno is the second spacecraft to orbit Jupiter, after the nuclear-powered Galileo orbiter, which orbited from 1995 to 2003. Unlike all earlier spacecraft sent to the outer Solar System and beyond—which used radioisotope thermoelectric generators for power—Juno is powered by solar panels, more commonly used by satellites orbiting Earth and working in the inner Solar System. Accordingly, Juno required the three largest solar panel wings ever deployed on a planetary probe (at the time of launching). These play an integral role in stabilizing the spacecraft as well as generating power.
+            </p>
+            <br>
+            <h5>Did You Know?</h5>
+            <ul>
+                <li>Juno is named after the Roman goddess who is the female counterpart to Jupiter. 
+                </li>
+                <li>Juno is the first spacecraft to fly as close as 2,600 miles to Jupiter's cloud tops. </li>
+                <li>Juno is the first spacecraft to fly 3D-printed titanium parts.</li>
+                <li>Juno has discovered large cyclones near Jupiter's poles.</li>
+            </ul>
+        </div>
+
+        <div class="animatedThing">
+            <h4 class="designh4Four">Spacecraft Operations</h4>
+            <br><br><br>
+            <table>
+                <tr>
+                    <th>Spacecraft</th>
+                    <th>Operational Status</th>
+                </tr>
+                <tr>
+                    <td>Voyager 1</td>
+                    <td>Active until possibly 2030</td>
+                </tr>
+                <tr>
+                    <td>New Horizons</td>
+                    <td>Active until 2028-2029</td>
+                </tr>
+                <tr>
+                    <td>Juno</td>
+                    <td>Active until September 2025</td>
+            </table>
+        </div>
+        <div class="animatedThing">
+            <h2 style="margin-top: 5px; color: #f59454;">___________________________</h2>
+            <button id="unique-button">
+                <a href = "https://www.facebook.com/Avireon" target="_blank">About Me</a>
+            </button>
+            <br><br><br><br><br>
+            <button id="unique-button">
+                <a href = "https://www.nasa.gov/" target="_blank">NASA</a>
+            </button>
+            <div class="agency">
+                <img src="ElongatedNasa.png">
+            </div>
+            <div class="sectioningsize2">
+            <h6>New From NASA:</h6>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/qGLi-prnxDE?si=sZyWBT57ZJjiAwuG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <footer>
+                <p style="margin: auto; color: #233d4d; font-weight: bold; height: 100px; text-align: center; line-height: 1.37;">
+                    For the Subject of E-Business and Technologies | NW1I
+                    <br>
+                    Submitted to: Mrs. Girlie Bulanon
+                    <br>
+                    <a href = "https://classroom.google.com/u/5/c/NzQ3MDM1ODczNjkx/a/NzUxOTcwNjQxNDU5/details">Activity 4: Space Exploration</a>
+                    <br>
+                    Submitted By: Angelo Jacob B. Basi
+                </p>
+            </footer>
+        </div>
+    </body>
+</html>
